@@ -2,6 +2,7 @@
 
 [![check](https://github.com/hacky1997/WhoseEmotionDoTextClassifiersRecover/actions/workflows/check.yml/badge.svg)](https://github.com/hacky1997/WhoseEmotionDoTextClassifiersRecover/actions/workflows/check.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License](https://img.shields.io/badge/license-Apache%202-blue?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
 [![Run outputs on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20run%20outputs-emotion__explicit__cue-yellow)](https://huggingface.co/datasets/hacky1997/emotion_explicit_cue)
 ![Paper status](https://img.shields.io/badge/paper-under%20review%20at%20IEEE%20TAC-lightgrey)
 
@@ -21,6 +22,9 @@ The main findings are:
 - Within the narrow range observed, neither in-domain accuracy nor model confidence predicted cross-corpus accuracy.
 
 These results suggest that writer-labelled benchmarks may partly penalize classifiers for agreeing with readers.
+
+## Pipeline Overview
+![emotion Pipeline](WhoseEmotion.png)
 
 ## Requirements
 
